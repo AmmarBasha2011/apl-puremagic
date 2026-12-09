@@ -1,20 +1,20 @@
 {
-  "name": "puremagic",
-  "package": "puremagic",
-  "version": "1.0.0",
-  "title": "مكتبة puremagic — مكتبة puremagic للغة APL للغة APL",
-  "description": "مكتبة puremagic للغة APL. كلمات عربية للغة APL تلف حزمة puremagic.",
-  "entry": "puremagic_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "puremagic"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "puremagic"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-puremagic"
+ "name": "puremagic",
+ "package": "puremagic",
+ "version": "1.0.0",
+ "title": "مكتبة puremagic للغة APL",
+ "description": "مكتبة puremagic للغة APL. كلمات عربية للغة APL تلف حزمة puremagic.",
+ "entry": "puremagic_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "puremagic"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "puremagic"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-puremagic"
 }
