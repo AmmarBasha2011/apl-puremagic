@@ -3,7 +3,7 @@
  "package": "puremagic",
  "version": "1.0.0",
  "title": "مكتبة puremagic للغة APL",
- "description": "مكتبة puremagic للغة APL. كلمات عربية للغة APL تلف حزمة puremagic.",
+ "description": "كشف نوع الملفات من محتواها بأسماء عربية: الامتدادات ونسبة الثقة.",
  "entry": "puremagic_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
